@@ -1,107 +1,29 @@
-# 🎯 ScoreEvaluator — If/Else Logic Project
+# C# Score Evaluator
 
-![C#](https://img.shields.io/badge/Language-C%23-blue)
-![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
-![Open Source](https://img.shields.io/badge/Open%20Source-Yes-green)
-![Clean Code](https://img.shields.io/badge/Clean%20Code-Approved-yellow)
+A console exercise that combines sample points for age, GPA, and work experience. It practices extracting scoring rules into methods and using `TryParse` to accept non-negative integers.
 
-## 📌 Overview
-ScoreEvaluator is a clean and well-structured C# console application that uses  
-if / else conditions to calculate a *final score* based on *Age, **GPA, and **Work Experience*.
+## Run locally
 
-The goal of the project is to practice:
-- Writing clean conditional logic  
-- Handling user input safely  
-- Separating code into small, readable methods  
-- Producing organized console applications  
+1. Clone this repository and open `SocoreEvaluator-IfElse.slnx` in a version of Visual Studio that supports the solution format.
+2. Install the .NET Framework 4.7.2 targeting pack if Visual Studio requests it.
+3. Run with **Ctrl+F5** and follow the console prompts.
 
----
+Source: [Program.cs](SocoreEvaluator-IfElse/Program.cs).
 
-## ✨ Features
-- Input validation using TryParse
-- Separate methods for each scoring category
-- Clear and maintainable code structure
-- Automatic final score calculation
-- Meaningful result messages (Excellent, Suitable, Needs Review, Not Approved)
+## Example
 
----
+```text
+Age: 22
+GPA: 18
+Experience: 3
+Your total score: 60
+You are excellent!
+```
 
-## 🧮 Scoring System
+## Behavior and limitations
 
-### 🔹 Age Score
-The program evaluates the user’s age and assigns points.  
-Younger users receive higher points, and older users receive slightly lower scores.
+This is a practice rubric, not an actual hiring or admissions tool. The current program accepts whole numbers only and does not check upper bounds for age or GPA.
 
-### 🔹 GPA Score
-Higher GPAs earn more points.  
-Exceptional academic performance increases the final score.
+## License
 
-### 🔹 Work Experience Score
-More years of experience lead to higher points.  
-Beginners get a small score, while experienced individuals earn higher values.
-
-### 🔹 Final Evaluation
-After calculating Age + GPA + Experience, the program produces a final result:  
-- A high total score results in *Excellent*  
-- Medium scores give *Suitable*  
-- Low scores lead to *Needs Review*  
-- Very low scores return *Not Approved*
-
----
-
-## 🚀 How to Run
-
-### 1️⃣ Clone the repository
-```bash
-https://github.com/imanalp/SocoreEvaluator-IfElse
-2️⃣ Open in Visual Studio
-
-Open the .sln file.
-
-3️⃣ Run the project
-
-Press F5 or Ctrl + F5 to start.
-
-4️⃣ Enter your information
-
-The program will guide you through entering:
-	•	Age
-	•	GPA
-	•	Work Experience
-
-All values are validated before scoring.
-🧱 Project Structure
-ScoreEvaluator/
- ├── Program.cs
- ├── Methods:
- │     - ReadIntInput()
- │     - CalculateAgeScore()
- │     - CalculateGpaScore()
- │     - CalculateExperienceScore()
- │     - EvaluateFinalResult()
- └── README.md
-💡 Purpose
-
-This project is perfect for practicing:
-	•	if / else logic
-	•	Input validation
-	•	Clean code structure
-	•	Method-based programming
-
-⸻
-
-🤝 Contributing
-
-Fork the project and submit improvements anytime.
-
-⸻
-
-📄 License
-
-Licensed under the MIT License.
-
-⸻
-
-⭐ Support
-
-If you enjoy this project, consider giving it a ⭐ on GitHub!
+MIT, as noted in the previous README. No separate `LICENSE` file is currently included.
